@@ -94,7 +94,7 @@ jobs:
           name: ${{ steps.release_meta.outputs.title }}
           body: |
             Automated Debug APK build for **Mary Kom Paint (Hapur)**.
-            - Repository: `digvijaygarg131-source/MARY-KOM-PAINT-apk`
+            - Repository: `digvijaygarg131-source/devgargapk`
             - Commit: `${{ github.sha }}`
             - Direct Download: **MaryKomPaint-debug.apk**
           files: |

@@ -4,9 +4,9 @@ Official e-commerce and bulk order Android app for **Mary Kom Paint (Hapur)** wi
 
 ## Direct APK Download
 
-- **Direct Debug APK Download:** [Download MaryKomPaint-debug.apk](https://github.com/digvijaygarg131-source/MARY-KOM-PAINT-apk/releases/latest/download/MaryKomPaint-debug.apk)
-- **All Releases:** [GitHub Releases](https://github.com/digvijaygarg131-source/MARY-KOM-PAINT-apk/releases)
-- **Automated Builds:** [GitHub Actions](https://github.com/digvijaygarg131-source/MARY-KOM-PAINT-apk/actions)
+- **Direct Debug APK Download:** [Download MaryKomPaint-debug.apk](https://github.com/digvijaygarg131-source/devgargapk/releases/latest/download/MaryKomPaint-debug.apk)
+- **All Releases:** [GitHub Releases](https://github.com/digvijaygarg131-source/devgargapk/releases)
+- **Automated Builds:** [GitHub Actions](https://github.com/digvijaygarg131-source/devgargapk/actions)
 
 ## Automated GitHub Actions Workflow
 
