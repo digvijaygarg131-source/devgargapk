@@ -1,11 +1,16 @@
-<div align="center">
+# Mary Kom Paint (Hapur) — Android App
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Official e-commerce and bulk order Android app for **Mary Kom Paint (Hapur)** with All-India delivery, Litre / Bucket / Drum quantity options, COD & Paytm checkout, and direct owner dispatch to **Nitin Garg (9627439000)**.
 
-  <h1>Built with AI Studio</h2>
+## Direct APK Download
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Direct Debug APK Download:** [Download MaryKomPaint-debug.apk](https://github.com/digvijaygarg131-source/MARY-KOM-PAINT-apk/releases/latest/download/MaryKomPaint-debug.apk)
+- **All Releases:** [GitHub Releases](https://github.com/digvijaygarg131-source/MARY-KOM-PAINT-apk/releases)
+- **Automated Builds:** [GitHub Actions](https://github.com/digvijaygarg131-source/MARY-KOM-PAINT-apk/actions)
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Automated GitHub Actions Workflow
 
-</div>
+Every push to `main` or `master` (or any `v*` tag, or manual trigger in the **Actions** tab) automatically:
+1. Restores the registered `debug.keystore` from `debug.keystore.base64` so Firebase & Google Sign-In work out of the box.
+2. Runs `./gradlew assembleDebug`.
+3. Uploads `MaryKomPaint-debug.apk` as a workflow artifact and publishes it to the **Latest Release** for direct phone installation.
